@@ -1,2 +1,2 @@
 # MASS_AstroSkillsLab_2026
-library needed for the workshop
+How to install Jupyter lab and the libraries needed for the workshop
