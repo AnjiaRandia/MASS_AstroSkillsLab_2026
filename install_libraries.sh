@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/usr/bin/env bash
 
 python3 -m venv skillslab-env
 source ./skillslab-venv/bin/activate
