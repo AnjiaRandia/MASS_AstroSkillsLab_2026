@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 
-python3 -m venv skillslab-env
+python3 -m venv skillslab-venv
 source ./skillslab-venv/bin/activate
 
 python -m pip install --upgrade pip
