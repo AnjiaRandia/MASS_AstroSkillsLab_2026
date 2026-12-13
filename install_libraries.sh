@@ -7,4 +7,5 @@ python -m pip install --upgrade pip
 echo "installing . . ."
 pip install numpy pandas astropy matplotlib scipy photutils jupyterlab 
 
-echo "done(  ^v^)b!\n type 'jupyter lab' to run jupyter lab"
+echo "done (  ^v^)b! to run jupyter lab:"
+echo "source ./skillslab-venv/bin/activate && jupyter lab"
